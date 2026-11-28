@@ -11,7 +11,7 @@
 <body>
     <!-- Navigering -->
     <nav>
-        <a href="index.html"><img src="images/logo.svg" alt="logga, en blå vattendroppe" class="logga"></a>
+        <a href="index.html"><img src="images/logo.svg" alt="logga, en blå vattendroppe" class="logga" width="50" height="50"></a>
         <ul>
             <li><a href="index.html">Startsida</a></li>
             <li><a href="redigering.html">Bildredigering</a></li>
@@ -21,14 +21,20 @@
     <main>
         <h1>Bildredigering</h1>
 
-        <!-- Bild 1 -->
+    <!-- Bild 1 -->
         <section class="jamforelse">
             <figure>
-                <img src="images/original/bildserie001.jpeg" alt="Bergsdal innan redigering">
+                <picture>
+                    <source srcset="images/original/bildserie001.webp" type="image/webp">
+                    <img src="images/original/bildserie001.jpg" alt="Bergsdal innan redigering" width="1000" height="750">
+                </picture>
                 <figcaption>Före</figcaption>
             </figure>
             <figure>
-                <img src="images/bildserie001.jpeg" alt="Bergsdal efter redigering">
+                <picture>
+                    <source srcset="images/bildserie001.webp" type="image/webp">
+                    <img src="images/bildserie001.jpg" alt="Bergsdal efter redigering" width="1000" height="750">
+                </picture>
                 <figcaption>Efter</figcaption>
             </figure>
         </section>
@@ -37,11 +43,17 @@
         <!-- Bild 2 -->
         <section class="jamforelse">
             <figure>
-                <img src="images/original/bildserie002.jpeg" alt="Båthus i Smögen före redigering">
+                <picture>
+                    <source srcset="images/original/bildserie002.webp" type="image/webp">
+                    <img src="images/original/bildserie002.jpg" alt="Båthus i Smögen före redigering" width="1000" height="639" loading="lazy">
+                </picture>
                 <figcaption>Före</figcaption>
             </figure>
             <figure>
-                <img src="images/bildserie002.jpeg" alt="Båthus i Smögen efter redigering">
+                <picture>
+                    <source srcset="images/bildserie002.webp" type="image/webp">
+                    <img src="images/bildserie002.jpg" alt="Båthus i Smögen efter redigering" width="1000" height="575" loading="lazy">
+                </picture>
                 <figcaption>Efter</figcaption>
             </figure>
         </section>
@@ -50,11 +62,17 @@
         <!-- Bild 3 -->
         <section class="jamforelse">
             <figure>
-                <img src="images/original/bildserie003.jpeg" alt="Bild på en blomma med en fluga före redigering">
+                <picture>
+                    <source srcset="images/original/bildserie003.webp" type="image/webp">
+                    <img src="images/original/bildserie003.jpg" alt="Bild på en blomma med en fluga före redigering" width="1000" height="1334" loading="lazy">
+                </picture>
                 <figcaption>Före</figcaption>
             </figure>
             <figure>
-                <img src="images/bildserie003.jpeg" alt="Bild på blomman utan flugan efter redigering">
+                <picture>
+                    <source srcset="images/bildserie003.webp" type="image/webp">
+                    <img src="images/bildserie003.jpg" alt="Bild på blomman utan flugan efter redigering" width="1000" height="1334" loading="lazy">
+                </picture>
                 <figcaption>Efter</figcaption>
             </figure>
         </section>

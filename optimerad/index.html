@@ -11,7 +11,7 @@
 <body>
     <!-- Navigering -->
     <nav>
-        <a href="index.html"><img src="images/logo.svg" alt="logga, en blå vattendroppe" class="logga"></a>
+        <a href="index.html"><img src="images/logo.svg" alt="logga, en blå vattendroppe" class="logga" width="50" height="50"></a>
         <ul>
             <li><a href="index.html">Startsida</a></li>
             <li><a href="redigering.html">Bildredigering</a></li>
@@ -20,7 +20,10 @@
     </nav>
     <!-- Header -->
     <header>
-        <img src="images/header.png" alt="en vattenflaska som ligger ner" class="header-bild">
+        <picture>
+            <source srcset="images/header.webp" type="image/webp">
+            <img src="images/header.jpg" alt="en vattenflaska som ligger ner" class="header-bild" width="1600" height="534">
+        </picture>
     </header>
     <main>
         <!-- Om uppgiften -->
@@ -31,11 +34,20 @@
         </section>
 
         <!-- Bildserien -->
-        <section class="bildserie">
-            <img src="images/bildserie001.jpeg" alt="Bergsdal med blommor">
-            <img src="images/bildserie002.jpeg" alt="Båthus i Smögen">
-            <img src="images/bildserie003.jpeg" alt="En stor blomma">
-        </section>
+        <div class="bildserie">
+            <picture>
+                <source srcset="images/bildserie001.webp" type="image/webp">
+                <img src="images/bildserie001.jpg" alt="Bergsdal med blommor" width="1000" height="750" loading="lazy">
+            </picture>
+            <picture>
+                <source srcset="images/bildserie002.webp" type="image/webp">
+                <img src="images/bildserie002.jpg" alt="båthus i Smögen" width="1000" height="575" loading="lazy">
+            </picture>
+            <picture>
+                <source srcset="images/bildserie003.webp" type="image/webp">
+                <img src="images/bildserie003.jpg" alt="En stor blomma" width="1000" height="1334" loading="lazy">
+            </picture>
+        </div>
     </main>
 </body>
 </html>
